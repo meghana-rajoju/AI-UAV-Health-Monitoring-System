@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Monitoring</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Drone Monitoring Dashboard</h1>
+</header>
+
+<nav>
+    <a href="index.html">Dashboard</a>
+    <a href="drones.html">Drones</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="reports.html">Reports</a>
+</nav>
+
+<div class="table-container">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Drone ID</th>
+                <th>Battery (%)</th>
+                <th>Health Score</th>
+                <th>Risk Level</th>
+            </tr>
+        </thead>
+
+        <tbody id="drone-table-body">
+            <!-- Drone data will be populated here by script.js -->
+        </tbody>
+
+    </table>
+
+</div>
+<script src="js/drones.js"></script>
+</body>
+</html>
